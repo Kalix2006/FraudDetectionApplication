@@ -1,0 +1,6 @@
+customerId,customerName,homeLocation,averageTransactionAmount,failedAttempts,knownDevices,knownLocations
+CUST-001,John Smith,New York,2500,0,DEV-001,New York
+CUST-002,Jane Doe,London,1200,0,DEV-002;DEV-003,London;Manchester
+CUST-003,Bob Johnson,Mumbai,400,2,DEV-004,Mumbai;Delhi
+CUST-004,Alice Williams,Tokyo,8000,0,DEV-005,Tokyo;Osaka
+CUST-005,Charlie Brown,Singapore,5000,0,DEV-006,Singapore

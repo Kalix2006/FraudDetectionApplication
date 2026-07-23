@@ -1,0 +1,2 @@
+[2026-06-21T14:06:12.942974400] FRAUD_ALERT | MEDIUM | Txn: TXN-002 | Customer: CUST-001 | Risk: 30 | Risk Score: 30, Triggered Rules: 1. Large Amount Rule 
+[2026-06-21T14:06:12.954516600] FRAUD_ALERT | MEDIUM | Txn: TXN-010 | Customer: CUST-004 | Risk: 40 | Risk Score: 40, Triggered Rules: 1. Merchant Risk Rule 
